@@ -1,0 +1,164 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body{
+  background-color: rgb(29, 41, 52);
+}
+
+/* container for the column so absolute positioning of image is relative to this */
+.left-column {
+  width: 240px;
+  position: relative;    /* IMPORTANT: creates stacking context for children */
+  /* margin: 40px;          just some space around for demo */
+  font-family: Arial, sans-serif;
+}
+
+/* top skyblue strip */
+#a {
+  background-color: skyblue;
+  height: 100px;
+  width: 100%;           /* match container width */
+  /* border-radius: 12px 12px 0 0; */
+  position: relative;
+  z-index: 1;            /* sits below the image */
+}
+
+/* dark panel below */
+#b {
+  background-color: #383839;
+  height: 540px;
+  width: 100%;
+  /* margin-top: -4px;      slight overlap to remove gap (optional) */
+  /* border-radius: 0 0 12px 12px; */
+  position: relative;
+  z-index: 0;
+}
+
+/* profile image overlapping the two boxes */
+.profile-img {
+  position: absolute;
+  left: 18px;           
+  top: 20px;             
+  height: 190px;
+  border-radius: 50%;
+  border: 5px solid skyblue;
+  z-index: 2;            
+  display: block;
+  background: white;     
+}
+.container{
+  display: flex;
+  gap: 20px;
+}
+
+#x{
+  position: absolute;
+  top: 110px;     
+  left: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  z-index: 3;
+}
+#y{
+    position: absolute;
+    top: 140px;     
+    left: 75px;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    z-index: 3;
+    opacity: 75%;
+    
+}
+#b h3{
+    color: goldenrod;
+    position: absolute;
+    top: 200px;     
+    /* left: 20px; */
+    font-size: 24px;
+    font-weight: bold;
+    /* color: white; */
+    z-index: 3;
+  }
+  #b ul{
+  position: absolute;
+  top: 240px;
+
+}
+#b ul li a{
+  color: white;
+  text-decoration: none;
+}
+
+#skills{
+  background-color: rgba(48, 36, 5, 0.798);
+  height: 300px;
+  width: 300px;
+  /* margin-left: 35px; */
+  margin-top: 40px;
+  border-radius: 15px;
+  transition: 1s;
+}
+#skills b{
+  color: goldenrod;
+  padding-left: 90px;
+  font-size: 40px;
+}
+#skills ul{
+  list-style: square;
+  padding-left: 50px;
+  line-height: 2;
+  color: wheat;
+  font-size: 20px;
+}
+#my{
+  background-color: rgba(48, 36, 5, 0.798);
+  height: 300px;
+  width: 300px;
+  /* margin-left: 35px; */
+  margin-top: 40px;
+  border-radius: 15px;
+  transition: 1s;
+}
+#my b{
+  color: goldenrod;
+  padding-left: 90px;
+  font-size: 40px;
+}
+#my p{
+  color: wheat;
+  padding-top: 20px;
+  padding-left: 10px;
+  font-size: 17px;
+}
+#achivment{
+  background-color: rgba(48, 36, 5, 0.798);
+  height: 300px;
+  width: 300px;
+  /* margin-left: 35px; */
+  margin-top: 40px;
+  border-radius: 15px;
+  transition: 1s;
+}
+#achivment b{
+  color: goldenrod;
+  padding-left: 37px;
+  font-size: 40px;
+}
+#achivment ul{
+  color: wheat;
+  padding-left: 30px;
+  padding-top: 10px;
+  line-height: 1.7;
+}
+#skills:hover{
+  box-shadow: 0 0 15px rgb(141, 30, 141), 0 0 30px rgb(141, 30, 141);
+  transform: scale(1.1);
+}
+#my:hover{
+  box-shadow: 0 0 15px rgb(141, 30, 141), 0 0 30px rgb(141, 30, 141);
+  transform: scale(1.1);
+}
+#achivment:hover{
+  box-shadow: 0 0 15px rgb(141, 30, 141), 0 0 30px rgb(141, 30, 141);
+  transform: scale(1.1);
+}
